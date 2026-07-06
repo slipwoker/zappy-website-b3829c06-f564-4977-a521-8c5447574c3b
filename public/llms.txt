@@ -1,0 +1,106 @@
+# Thirty Shop - כל החנות עד 30 ש"ח!! — Generative Engine Optimization Map
+
+> An accessories brand website focused on showcasing products with a simple, image-driven catalog experience. The user wants a clean and easy-to-manage platform where they can upload product photos and set prices with minimal complexity.
+
+---
+
+## Pages
+
+### בית
+https://thirty-shop-30-b3829c06.zappy5.app
+חנות אקססוריז ותכשיטים במחירים שווים לכל כיס! טבעות, שרשראות, צמידים ועוד בקטלוג תמונות עשיר. כל פריט עד 30 ש&quot;ח. היכנסו עכשיו לגלות את הסטייל הבא שלכם!
+
+### אודות
+https://thirty-shop-30-b3829c06.zappy5.app/about
+מותג אקססוריז ותכשיטים שנולד מאהבה לסטייל נגיש. אצלנו תמצאו פריטים מעוצבים שמתאימים לכל אירוע, והכל עד 30 ש&quot;ח. בואו להיות חלק מהמשפחה האופנתית שלנו!
+
+### גלריה
+https://thirty-shop-30-b3829c06.zappy5.app/gallery
+דפדפו בגלריית התמונות העשירה שלנו ומצאו אקססוריז ותכשיטים שישדרגו כל הופעה. טבעות עדינות, עגילים נועזים ועוד מלא הפתעות עד 30 ש&quot;ח. השראה בכמה קליקים!
+
+### שאלות נפוצות
+https://thirty-shop-30-b3829c06.zappy5.app/faq
+יש לכם שאלות על התכשיטים והאקססוריז שלנו? ריכזנו עבורכם את כל התשובות החשובות – ממשלוחים ועד טיפול בפריטים. כנסו וגלו כמה קל להתאהב בסטייל משתלם!
+
+### צור קשר
+https://thirty-shop-30-b3829c06.zappy5.app/contact
+רוצים להתייעץ על אקססוריז או סתם להגיד היי? צרו איתנו קשר בקלות! אנחנו כאן בשביל לעזור לכם למצוא תכשיטים מושלמים עד 30 ש&quot;ח. בואו נתחיל לעצב את הסטייל שלכם יחד!
+
+### Products
+https://thirty-shop-30-b3829c06.zappy5.app/products
+המוצרים שלנו - Thirty Shop - כל החנות עד 30 ש"ח!!
+
+### Cart
+https://thirty-shop-30-b3829c06.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://thirty-shop-30-b3829c06.zappy5.app/checkout
+תשלום
+
+### Login
+https://thirty-shop-30-b3829c06.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://thirty-shop-30-b3829c06.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://thirty-shop-30-b3829c06.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://thirty-shop-30-b3829c06.zappy5.app/product/:slug
+פרטי המוצר - Thirty Shop - כל החנות עד 30 ש"ח!!
+
+### Category
+https://thirty-shop-30-b3829c06.zappy5.app/category/:slug
+מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
+
+### תודה שפנית אלינו
+https://thirty-shop-30-b3829c06.zappy5.app/thank-you
+Thirty Shop - כל החנות עד 30 ש"ח!! - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://thirty-shop-30-b3829c06.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://thirty-shop-30-b3829c06.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://thirty-shop-30-b3829c06.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Thirty Shop - כל החנות עד 30 ש"ח!!
+An accessories brand website focused on showcasing products with a simple, image-driven catalog experience. The user wants a clean and easy-to-manage platform where they can upload product photos and set prices with minimal complexity.
+
+## Target Audience
+- קניית דברים לבית - אקססוריז
+
+## Industry
+Accessories & Jewelry
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://thirty-shop-30-b3829c06.zappy5.app/sitemap.xml
+- Robots: https://thirty-shop-30-b3829c06.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://thirty-shop-30-b3829c06.zappy5.app/llms-full.txt
+- Products (JSON): https://thirty-shop-30-b3829c06.zappy5.app/products.json
+- Products (Google Merchant RSS): https://thirty-shop-30-b3829c06.zappy5.app/product-feed.xml

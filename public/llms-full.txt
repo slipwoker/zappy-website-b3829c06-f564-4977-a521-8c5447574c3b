@@ -2,13 +2,13 @@
 
 An accessories brand website focused on showcasing products with a simple, image-driven catalog experience. The user wants a clean and easy-to-manage platform where they can upload product photos and set prices with minimal complexity.
 
-Source: https://thirty-shop-30-b3829c06.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו עולם של תכשיטים ואקססוריז אופנתיים — Thirty Shop - כל החנות עד 30 ש&quot;ח!!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app
+URL: https://example.com
 Description: חנות אקססוריז ותכשיטים במחירים שווים לכל כיס! טבעות, שרשראות, צמידים ועוד בקטלוג תמונות עשיר. כל פריט עד 30 ש&quot;ח. היכנסו עכשיו לגלות את הסטייל הבא שלכם!
 
 גלו עולם של תכשיטים ואקססוריז אופנתיים — Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -528,7 +528,7 @@ Description: חנות אקססוריז ותכשיטים במחירים שווי�
 
 ## הכירו את הסיפור שמאחורי הסטייל המושלם — Thirty Shop - כל החנות עד 30 ש&quot;ח!!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/about
+URL: https://example.com/about
 Description: מותג אקססוריז ותכשיטים שנולד מאהבה לסטייל נגיש. אצלנו תמצאו פריטים מעוצבים שמתאימים לכל אירוע, והכל עד 30 ש&quot;ח. בואו להיות חלק מהמשפחה האופנתית שלנו!
 
 הכירו את הסיפור שמאחורי הסטייל המושלם — Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -919,7 +919,7 @@ Thirty Shop נולדה מתוך אהבה לפרטים הקטנים. אנחנו �
 
 ## היכונו להתאהב: גלריית אקססוריז מעוררת השראה — Thirty Shop - כל החנות עד 30 ש&quot;ח!!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/gallery
+URL: https://example.com/gallery
 Description: דפדפו בגלריית התמונות העשירה שלנו ומצאו אקססוריז ותכשיטים שישדרגו כל הופעה. טבעות עדינות, עגילים נועזים ועוד מלא הפתעות עד 30 ש&quot;ח. השראה בכמה קליקים!
 
 היכונו להתאהב: גלריית אקססוריז מעוררת השראה — Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -1263,7 +1263,7 @@ Description: דפדפו בגלריית התמונות העשירה שלנו ומ
 
 ## תשובות לכל השאלות על האקססוריז המושלמים — Thirty Shop - כל החנות עד 30 ש&quot;ח!!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/faq
+URL: https://example.com/faq
 Description: יש לכם שאלות על התכשיטים והאקססוריז שלנו? ריכזנו עבורכם את כל התשובות החשובות – ממשלוחים ועד טיפול בפריטים. כנסו וגלו כמה קל להתאהב בסטייל משתלם!
 
 תשובות לכל השאלות על האקססוריז המושלמים — Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -1654,7 +1654,7 @@ Description: יש לכם שאלות על התכשיטים והאקססוריז �
 
 ## דברו איתנו והפכו כל אאוטפיט לחלום — Thirty Shop - כל החנות עד 30 ש&quot;ח!!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצים להתייעץ על אקססוריז או סתם להגיד היי? צרו איתנו קשר בקלות! אנחנו כאן בשביל לעזור לכם למצוא תכשיטים מושלמים עד 30 ש&quot;ח. בואו נתחיל לעצב את הסטייל שלכם יחד!
 
 דברו איתנו והפכו כל אאוטפיט לחלום — Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -2018,7 +2018,7 @@ Thirty Shop נולדה מתוך אהבה לפרטים הקטנים — עגיל�
 
 ## מוצרים
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -2280,7 +2280,7 @@ Description: המוצרים שלנו - Thirty Shop - כל החנות עד 30 ש"
 
 ## עגלת קניות
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -2518,7 +2518,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -2942,7 +2942,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -3187,7 +3187,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -3587,7 +3587,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -3849,7 +3849,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -4140,7 +4140,7 @@ Thirty Shop - כל החנות עד 30 ש"ח!! מחויבת לשביעות רצו
 
 ## פרטי המוצר
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 פרטי המוצר - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -4380,7 +4380,7 @@ Description: פרטי המוצר - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 ## מוצרים
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
@@ -4644,7 +4644,7 @@ Description: מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 ## מדיניות פרטיות
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4926,7 +4926,7 @@ Thirty Shop - כל החנות עד 30 ש"ח!! ("החברה", "אנו", "שלנו
 
 ## הצהרת נגישות
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5217,7 +5217,7 @@ Thirty Shop - כל החנות עד 30 ש"ח!! מחויבת להנגיש את ה�
 
 ## תנאי שימוש
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5527,7 +5527,7 @@ Thirty Shop - כל החנות עד 30 ש"ח!! מספקת Accessories & Jewelry �
 
 ## תודה שפנית אלינו
 
-URL: https://thirty-shop-30-b3829c06.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Thirty Shop - כל החנות עד 30 ש"ח!! - תודה שפנית אלינו
 
 תודה שפנית אלינו

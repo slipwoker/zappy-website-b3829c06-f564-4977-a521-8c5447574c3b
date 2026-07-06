@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://thirty-shop-30-b3829c06.zappy5.app
+https://example.com
 חנות אקססוריז ותכשיטים במחירים שווים לכל כיס! טבעות, שרשראות, צמידים ועוד בקטלוג תמונות עשיר. כל פריט עד 30 ש&quot;ח. היכנסו עכשיו לגלות את הסטייל הבא שלכם!
 
 ### אודות
-https://thirty-shop-30-b3829c06.zappy5.app/about
+https://example.com/about
 מותג אקססוריז ותכשיטים שנולד מאהבה לסטייל נגיש. אצלנו תמצאו פריטים מעוצבים שמתאימים לכל אירוע, והכל עד 30 ש&quot;ח. בואו להיות חלק מהמשפחה האופנתית שלנו!
 
 ### גלריה
-https://thirty-shop-30-b3829c06.zappy5.app/gallery
+https://example.com/gallery
 דפדפו בגלריית התמונות העשירה שלנו ומצאו אקססוריז ותכשיטים שישדרגו כל הופעה. טבעות עדינות, עגילים נועזים ועוד מלא הפתעות עד 30 ש&quot;ח. השראה בכמה קליקים!
 
 ### שאלות נפוצות
-https://thirty-shop-30-b3829c06.zappy5.app/faq
+https://example.com/faq
 יש לכם שאלות על התכשיטים והאקססוריז שלנו? ריכזנו עבורכם את כל התשובות החשובות – ממשלוחים ועד טיפול בפריטים. כנסו וגלו כמה קל להתאהב בסטייל משתלם!
 
 ### צור קשר
-https://thirty-shop-30-b3829c06.zappy5.app/contact
+https://example.com/contact
 רוצים להתייעץ על אקססוריז או סתם להגיד היי? צרו איתנו קשר בקלות! אנחנו כאן בשביל לעזור לכם למצוא תכשיטים מושלמים עד 30 ש&quot;ח. בואו נתחיל לעצב את הסטייל שלכם יחד!
 
 ### Products
-https://thirty-shop-30-b3829c06.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 ### Cart
-https://thirty-shop-30-b3829c06.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://thirty-shop-30-b3829c06.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://thirty-shop-30-b3829c06.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://thirty-shop-30-b3829c06.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://thirty-shop-30-b3829c06.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://thirty-shop-30-b3829c06.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 ### Category
-https://thirty-shop-30-b3829c06.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - Thirty Shop - כל החנות עד 30 ש"ח!!
 
 ### תודה שפנית אלינו
-https://thirty-shop-30-b3829c06.zappy5.app/thank-you
+https://example.com/thank-you
 Thirty Shop - כל החנות עד 30 ש"ח!! - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://thirty-shop-30-b3829c06.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://thirty-shop-30-b3829c06.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://thirty-shop-30-b3829c06.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -99,8 +99,8 @@ Accessories & Jewelry
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://thirty-shop-30-b3829c06.zappy5.app/sitemap.xml
-- Robots: https://thirty-shop-30-b3829c06.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://thirty-shop-30-b3829c06.zappy5.app/llms-full.txt
-- Products (JSON): https://thirty-shop-30-b3829c06.zappy5.app/products.json
-- Products (Google Merchant RSS): https://thirty-shop-30-b3829c06.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

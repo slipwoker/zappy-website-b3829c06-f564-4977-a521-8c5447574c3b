@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://thirty-shop-30-b3829c06.zappy5.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
